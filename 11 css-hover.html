@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hover Effects and Animation</title>
+
+    <style>
+        /* Basic styling */
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 50px;
+        }
+
+        /* Button styling */
+        .btn {
+            background-color: blue;
+            color: white;
+            padding: 12px 25px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background-color 0.5s, transform 0.5s;
+        }
+
+        /* Hover effect */
+        .btn:hover {
+            background-color: green;
+            transform: scale(1.1);
+        }
+
+        /* Animation box */
+        .box {
+            width: 250px;
+            margin: 40px auto;
+            padding: 20px;
+            background-color: orange;
+            color: white;
+            border-radius: 10px;
+            animation: moveBox 3s infinite alternate;
+        }
+
+        /* Keyframes animation */
+        @keyframes moveBox {
+            from {
+                transform: translateX(-50px);
+            }
+            to {
+                transform: translateX(50px);
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>CSS Hover Effects</h1>
+
+    <button class="btn">Hover Over Me</button>
+
+    <div class="box">
+        Welcome to CSS Animation!
+    </div>
+
+</body>
+</html>
